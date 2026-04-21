@@ -1,18 +1,26 @@
+#include "Node.h"
 #include "SinglyLinkedList.h"
 #include "DoublyLinkedList.h"
 
 int main() {
-    SinglyLinkedList<int> sList;
-    sList.pushBack(1);
-    sList.pushBack(2);
-    sList.pushFront(0);
-    sList.print();
+    SinglyLinkedList<int> list;
 
-    DoublyLinkedList<int> dList;
-    dList.pushBack(10);
-    dList.pushBack(20);
-    dList.pushFront(5);
-    dList.print();
+    list.push_back(10);
+    list.push_back(20);
+    list.push_front(5);
+
+    list.print();
+
+    list.remove(1);
+    list.print();
+
+    DoublyLinkedList<int> dlist;
+
+    dlist.push_back(1);
+    dlist.push_back(2);
+    dlist.push_front(0);
+
+    dlist.print();
 
     return 0;
 }
