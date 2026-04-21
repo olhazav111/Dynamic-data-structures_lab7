@@ -1,7 +1,7 @@
 #pragma once
 #include <memory>
 
-template <typename T>
+template<typename T>
 struct Node {
     T data;
     std::shared_ptr<Node<T>> next;
